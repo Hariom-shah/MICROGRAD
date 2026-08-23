@@ -1,1 +1,1 @@
-# GPT_
+# It's a micrograd
